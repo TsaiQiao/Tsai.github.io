@@ -468,7 +468,7 @@ button:focus-visible {
   height: 66px;
   margin: -33px 0 0 -26px;
   z-index: 2;
-  background: var(--c-star);
+  background: var(--c-white);
   clip-path: polygon(0 0, 100% 50%, 0 100%);
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
   pointer-events: none;
