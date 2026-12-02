@@ -248,13 +248,33 @@
     if (panel.querySelector('.carousel__player')) return;
     var iframe = document.createElement('iframe');
     iframe.className = 'carousel__player';
-    iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+    // enablejsapi=1：讓網站可以對播放器下「暫停」指令
+    iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&enablejsapi=1';
     iframe.title = p.title + '（YouTube 影片）';
     iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = 'strict-origin-when-cross-origin';
     panel.appendChild(iframe);
     panel.classList.add('is-playing');
+  }
+
+  // 暫停正在播放的影片（保留播放器，回來後可以按播放繼續看）
+  function pausePlayback() {
+    var player = carousel.querySelector('.carousel__player');
+    if (!player || !player.contentWindow) return;
+    player.contentWindow.postMessage(
+      JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'
+    );
+  }
+
+  // 輪播被捲出畫面（滑到首頁、遊戲區，或點分類按鈕跳走）時，自動暫停
+  if ('IntersectionObserver' in window) {
+    var playerWatcher = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.intersectionRatio < 0.3) pausePlayback();
+      });
+    }, { threshold: [0, 0.3] });
+    playerWatcher.observe(carousel);
   }
 
   // 播放器被所在環境擋下時（例如預覽頁面禁止嵌入 YouTube），改顯示提示與連結
