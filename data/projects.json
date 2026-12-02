@@ -1,0 +1,144 @@
+[
+  {
+    "id": "anim-01",
+    "title": "測試動畫 1",
+    "author": [
+      "000",
+      "000",
+      "000"
+    ],
+    "category": "animation",
+    "description": "測試用影片，之後換成正式作品的簡介。",
+    "cover": "images/anim-01.jpg",
+    "url": "https://youtu.be/d5UJE5PlPug",
+    "platform": "YouTube",
+    "year": 2026,
+    "featured": true
+  },
+  {
+    "id": "anim-02",
+    "title": "測試動畫 2",
+    "author": [
+      "000",
+      "000"
+    ],
+    "category": "animation",
+    "description": "測試用影片，之後換成正式作品的簡介。",
+    "cover": "images/anim-02.jpg",
+    "url": "https://youtu.be/WCGpInGtk7Q",
+    "platform": "YouTube",
+    "year": 2026
+  },
+  {
+    "id": "anim-03",
+    "title": "測試動畫 3",
+    "author": [
+      "000",
+      "000"
+    ],
+    "category": "animation",
+    "description": "測試用影片，之後換成正式作品的簡介。",
+    "cover": "images/anim-03.jpg",
+    "url": "https://youtu.be/2ruDqjnqZqQ",
+    "platform": "YouTube",
+    "year": 2026
+  },
+  {
+    "id": "anim-04",
+    "title": "測試動畫 4",
+    "author": [
+      "000",
+      "000"
+    ],
+    "category": "animation",
+    "description": "測試用影片，之後換成正式作品的簡介。",
+    "cover": "images/anim-04.jpg",
+    "url": "https://youtu.be/Xau5oHTJiA0",
+    "platform": "YouTube",
+    "year": 2026
+  },
+  {
+    "id": "game-01",
+    "title": "2026的我們休學賣雞排",
+    "author": [
+      "蔡佩喬",
+      "李如庭",
+      "蔡芯穎"
+    ],
+    "category": "game",
+    "description": "以「遇到各種困難休學後的擺攤生活」為主題的模擬類遊戲。進退兩難的你選擇休學、靠賣雞排維生還學貸，體驗經營雞排攤的日常——但得先打倒衛生稽查員。",
+    "controls": "移動：WASD／方向鍵\n跳躍：空白鍵\n攻擊：滑鼠左鍵（三段式攻擊）",
+    "cover": "images/game-01.jpg",
+    "url": "https://tsaiqiao.itch.io/in2026weselling-chicken-chops",
+    "platform": "Windows",
+    "year": 2025
+  },
+  {
+    "id": "game-02",
+    "title": "企鵝西下",
+    "author": [
+      "蔡佩喬"
+    ],
+    "category": "game",
+    "description": "以 Unity 製作的 3D 動作角色扮演遊戲。（測試用簡介，之後換成正式內容。）",
+    "controls": "移動：WASD／方向鍵\n跳躍：空白鍵\n攻擊：滑鼠左鍵（三段式攻擊）",
+    "cover": "images/game-02.jpg",
+    "url": "https://tsaiqiao.itch.io/penguen-w-down",
+    "platform": "PC",
+    "year": 2025
+  },
+  {
+    "id": "game-03",
+    "title": "期末",
+    "author": [
+      "蔡佩喬"
+    ],
+    "category": "game",
+    "description": "以「臺灣」與「時間」為主題的 Game Jam 作品，2D 像素風動作冒險 RPG，使用 Unity 製作，可直接在瀏覽器遊玩。",
+    "controls": "",
+    "cover": "images/game-03.jpg",
+    "url": "https://tsaiqiao.itch.io/rpg-0414",
+    "platform": "網頁（HTML5）",
+    "year": 2025
+  },
+  {
+    "id": "game-04",
+    "title": "We Become What We Behold",
+    "author": [
+      "Nicky Case"
+    ],
+    "category": "game",
+    "description": "（測試用：他人作品）一款關於新聞循環與惡性循環的短篇實驗性網頁遊戲，帶點黑色幽默，幾分鐘就能玩完。",
+    "controls": "滑鼠點擊操作",
+    "cover": "images/game-04.jpg",
+    "url": "https://ncase.itch.io/wbwwb",
+    "platform": "網頁（HTML5）"
+  },
+  {
+    "id": "game-05",
+    "title": "PolyTrack",
+    "author": [
+      "Kodub"
+    ],
+    "category": "game",
+    "description": "（測試用：他人作品）受 TrackMania 啟發的低多邊形賽車遊戲，有迴圈、跳台和高速賽道，還能用關卡編輯器自製並分享賽道。",
+    "controls": "駕駛：WASD／方向鍵\n重新開始：R 或 Enter",
+    "cover": "images/game-05.jpg",
+    "url": "https://kodub.itch.io/polytrack",
+    "platform": "網頁／Windows／macOS／Linux／Android"
+  },
+  {
+    "id": "game-06",
+    "title": "Six Cats Under",
+    "author": [
+      "Team Bean Loop",
+      "Mosu"
+    ],
+    "category": "game",
+    "description": "（測試用：他人作品）短篇可愛的點擊解謎遊戲。你扮演一隻幽靈，指揮一群貓咪逃出困境。最初是 Game Jam 作品。",
+    "controls": "滑鼠點擊物品與貓咪互動",
+    "cover": "images/game-06.jpg",
+    "url": "https://teambeanloop.itch.io/six-cats-under",
+    "platform": "網頁／Windows／macOS／Linux"
+  }
+]
